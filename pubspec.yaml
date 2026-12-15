@@ -1,0 +1,21 @@
+name: nasheed_player
+description: مشغل أناشيد مع فلترة تلقائية للموسيقى وتشغيل بالخلفية.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  just_audio: ^0.10.0
+  just_audio_background: ^0.0.1-beta.15
+  audio_session: ^0.1.21
+  audio_metadata_reader: ^1.4.0
+  file_picker: ^8.1.0
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.0
+
+flutter:
+  uses-material-design: true
